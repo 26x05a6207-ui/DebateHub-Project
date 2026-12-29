@@ -1,0 +1,6 @@
+debatehub.db
+*.class
+
+# Runtime data
+uploads/*
+!uploads/.gitkeep
